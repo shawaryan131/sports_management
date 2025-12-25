@@ -1,0 +1,64 @@
+<!doctype html>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>Admin Dashboard</h1>
+<a href="index.html">Public Site</a>
+</header>
+
+
+<main>
+<div id="auth-area">
+<h2>Admin Login</h2>
+<input id="email" placeholder="Email" />
+<input id="password" placeholder="Password" type="password" />
+<button id="login-btn">Login</button>
+<button id="logout-btn" style="display:none">Logout</button>
+<div id="auth-msg"></div>
+</div>
+
+
+<div id="admin-panel" style="display:none">
+<h2>Manage Players</h2>
+<form id="player-form">
+<input id="p-name" placeholder="Name" required />
+<input id="p-jersey" placeholder="Jersey No" required />
+<input id="p-pos" placeholder="Position" required />
+<button type="submit">Add Player</button>
+</form>
+<div id="players-admin-list">Loading...</div>
+
+
+<hr/>
+
+
+<h2>Manage Matches</h2>
+<form id="match-form">
+<input id="m-date" type="date" required />
+<input id="m-time" type="time" required />
+<input id="m-opponent" placeholder="Opponent" required />
+<input id="m-venue" placeholder="Venue" required />
+<button type="submit">Add Match</button>
+</form>
+<div id="matches-admin-list">Loading...</div>
+
+
+<hr/>
+
+
+<h2>Manage Stadiums</h2>
+<form id="stadium-form">
+<input id="s-name" placeholder="Stadium Name" required />
+<input id="s-location" placeholder="Location" required />
+<input id="s-capacity" placeholder="Capacity" type="number" required />
+<button type="submit">Add Stadium</button>
+</form>
+<div id="stadiums-admin-list">Loading...</div>
+</div>
+</main>
+
+<script type="module" src="firebase-config.js"></script>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
